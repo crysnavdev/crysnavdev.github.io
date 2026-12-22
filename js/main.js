@@ -2,6 +2,10 @@ class DCLogic {}
 class Component extends DCLogic {
 goDown = () => this.slideTo('about');
 goMore = () => this.slideTo('more');
+goContact = (event) => {
+event.preventDefault();
+this.slideTo('contact');
+};
 show = (key) => {
 ['dogs', 'reading', 'music', 'hobbies'].forEach((name) => {
 const panel = document.getElementById('panel-' + name);
@@ -42,6 +46,7 @@ renderVals() {
 return {
 goDown: this.goDown,
 goMore: this.goMore,
+goContact: this.goContact,
 toggleSound: this.toggleSound,
 show_dogs: () => this.show('dogs'),
 show_reading: () => this.show('reading'),

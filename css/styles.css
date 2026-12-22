@@ -11,7 +11,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #000000;outline-offset:4p
 @media (prefers-reduced-motion: reduce){.down{animation:none}}
 [hidden]{display:none!important}
 @font-face{font-family:'En Clair';src:url('../assets/EnClair.otf') format('opentype'),url('../assets/EnClairRegular.ttf') format('truetype');font-display:swap}
-.contact{box-sizing:border-box;padding:80px 6%;display:flex;flex-direction:column;align-items:center;gap:32px}
+.contact{min-height:100vh;justify-content:center;box-sizing:border-box;padding:80px 6%;display:flex;flex-direction:column;align-items:center;gap:32px}
 .contact h2{margin:0;font-family:'En Clair',cursive;font-weight:400;font-size:clamp(48px,7vw,88px);line-height:1.2}
 .contact form{width:100%;max-width:560px;display:flex;flex-direction:column;gap:8px}
 .contact label{font-size:18px;font-weight:600;margin-top:12px}
